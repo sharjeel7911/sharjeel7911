@@ -53,7 +53,7 @@
 
 <h3 align="center">Operating Systems & Editors</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,redhat,vscode,neovim&perline=8" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,vscode,neovim&perline=8" />
 </p>
 
 <br/>
