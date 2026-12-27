@@ -2,16 +2,18 @@
 
 <h2 align="center">raabta</h2>
 <br>
+
 <p align="center">
   <a href="https://linkedin.com/in/sharjeel7911" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=linkedin" height="48" style="vertical-align: middle;" />
   </a>&nbsp;&nbsp;
-  <a href="mailto:sharjeelahmad7911@gmail.com">
+  <a href="mailto:sharjeelahmad7911@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="./icons/Email.svg" height="48" style="vertical-align: middle;" />
   </a>
 </p>
 
 <br>
+
 <p align="center">
   <a href="https://sharjeel.is-a.dev" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/home-CBA6F7?style=for-the-badge&logoColor=white" alt="Portfolio" />
