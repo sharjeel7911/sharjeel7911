@@ -28,7 +28,7 @@
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,python,flask,fastapi,cs,c,cpp,anaconda&perline=10" />
+  <img src="https://skillicons.dev/icons?i=nodejs,python,go,flask,fastapi,cs,c,cpp,anaconda&perline=10" />
 </p>
 
 <h3 align="center">Databases</h3>
