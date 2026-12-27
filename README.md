@@ -33,7 +33,7 @@
 
 <h3 align="center">Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,javascript,typescriptcs,c,cpp&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,go,javascript,typescript,cs,c,cpp&perline=10" />
 </p>
 
 <h3 align="center">Databases</h3>
