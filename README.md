@@ -1,7 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=35&pause=1000&color=CBA6F7&width=750&height=65&lines=Hi+%F0%9F%91%8B%2C+im+sharjeel;programmer+in+progress+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-##  raabta
-
+<h2 align="center">raabta</h2>
 <br>
 <p align="center">
   <a href="https://linkedin.com/in/sharjeel7911" target="_blank" rel="noopener noreferrer">
