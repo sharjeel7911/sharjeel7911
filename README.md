@@ -23,12 +23,17 @@
 
 <h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,javascript,typescript&perline=9" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,&perline=9" />
 </p>
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,python,go,fastapi,cs,c,cpp&perline=10" />
+  <img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi&perline=10" />
+</p>
+
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,go,javascript,typescriptcs,c,cpp&perline=10" />
 </p>
 
 <h3 align="center">Databases</h3>
