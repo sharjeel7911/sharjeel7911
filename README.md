@@ -15,6 +15,6 @@
 <br>
 <p align="center">
   <a href="https://sharjeel.is-a.dev" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/my home-CBA6F7?style=for-the-badge&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/home-CBA6F7?style=for-the-badge&logoColor=white" alt="Portfolio" />
   </a>
 </p>
