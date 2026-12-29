@@ -17,6 +17,6 @@
 <p align="center">
   <a href="https://sharjeel.is-a.dev" target="_blank" rel="noopener noreferrer">
     <!-- <img src="https://img.shields.io/badge/[گھر] -CBA6F7?style=for-the-badge&logoColor=white" alt="Portfolio" /> -->
-    <img src="https://img.shields.io/badge/%DA%AF%DA%BE%D8%B1-CBA6F7?style=for-the-badge&labelColor=1e1e2e" alt="گھر" />
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Naskh+Arabic&size=24&duration=1&pause=999999&color=CBA6F7&center=false&vCenter=true&width=100&height=40&lines=گھر" alt="گھر" />
   </a>
 </p>
